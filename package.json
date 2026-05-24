@@ -1,0 +1,27 @@
+{
+  "name": "username-db",
+  "version": "1.0.0",
+  "description": "This project can not be viewed using the gh pages so if you want to see it I'm pretty sure you have to clone or fork the project or whatever. Hf!",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leoquan09/username-db.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/leoquan09/username-db/issues"
+  },
+  "homepage": "https://github.com/leoquan09/username-db#readme",
+  "dependencies": {
+    "ejs": "^5.0.2",
+    "express": "^5.2.1",
+    "pg": "^8.21.0"
+  }
+}
