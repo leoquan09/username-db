@@ -1,12 +1,12 @@
 const pool = require('./pool');
 
 async function getAllUsernames() {
-    const { rows } = await pool.query('SELECT * FROM usernames');
+    const { rows } = await pool.query('SELECT * FROM usernames WHERE username IS NOT NULL');
     return rows;
 };
 
-async function insertUsername() {
-    await pool.query('INSERT INTO usernames (username) VALUE ($1)', [username]);
+async function insertUsername(username) {
+    await pool.query('INSERT INTO usernames (username) VALUES ($1)', [username]);
 };
 
 module.exports = {

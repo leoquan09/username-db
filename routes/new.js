@@ -1,14 +1,9 @@
-const { Router, application } = require('express');
+const { Router } = require('express');
 const newRouter = Router();
-const path = require('path');
+const controller = require('../controllers/controller.js');
 
-newRouter.get('/new', (req, res) => {
-    res.render('new.ejs');
-});
+newRouter.get('/new', controller.createUsernameGet);
 
-newRouter.post('/new', (req, res) => {
-    console.log('username to be saved:', req.body.name);
-    res.redirect('/');
-});
+newRouter.post('/new', controller.createUsernamePost);
 
 module.exports = newRouter;
